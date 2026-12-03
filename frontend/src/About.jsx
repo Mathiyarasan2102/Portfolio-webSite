@@ -4,7 +4,7 @@ import img from "./assets/img.jpg";
 export default function About() {
     const items = [
         { label: "Availability", value: "Open for Opportunities" },
-        { label: "Location", value: "Trichy, Tamil Nadu" },
+        { label: "Location", value: "Chennai, Tamil Nadu" },
         { label: "Education", value: "B.E. Computer Science" },
         { label: "Focus", value: "Scalable MERN Architectures" },
     ];
