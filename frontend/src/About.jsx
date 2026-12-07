@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion } from "framer-motion"; // eslint-disable-line no-unused-vars
 import img from "./assets/img.jpg";
 
 export default function About() {
@@ -37,7 +37,7 @@ export default function About() {
                             </h2>
                             <div className="relative w-full max-w-sm aspect-[4/5] p-2 bg-brand-dark border border-brand-dark-border group overflow-hidden">
                                 <div className="absolute inset-0 bg-transparent group-hover:bg-brand-accent/5 z-10 transition-colors duration-700 pointer-events-none"></div>
-                                <img src={img} alt="Mathiyarasan" className="w-full h-full object-cover filter grayscale opacity-90 group-hover:opacity-100 group-hover:grayscale-[0.5] transition-all duration-1000 group-hover:scale-[1.03] scale-100 origin-center relative z-0" />
+                                <img src={img} alt="Mathiyarasan" className="w-full h-full object-cover opacity-100 transition-all duration-1000 group-hover:scale-[1.03] scale-100 origin-center relative z-0" />
                             </div>
                         </motion.div>
                     </div>

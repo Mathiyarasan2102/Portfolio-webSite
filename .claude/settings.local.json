@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(powershell -command 'Test-NetConnection -ComputerName localhost -Port 5173')",
+      "Bash(curl -s localhost:5173)",
+      "Bash(curl:*)",
+      "Bash(npx eslint:*)",
+      "Bash(echo \"exit=$?\")",
+      "Read(//tmp/**)",
+      "Bash(./node_modules/.bin/eslint src/About.jsx)",
+      "Bash(echo \"EXIT=$?\")",
+      "Bash(./node_modules/.bin/eslint src:*)",
+      "Bash(python:*)"
+    ]
+  }
+}
