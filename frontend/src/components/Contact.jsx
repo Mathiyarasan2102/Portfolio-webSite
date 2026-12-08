@@ -86,7 +86,7 @@ export default function Contact() {
                                 {[
                                     { icon: Mail, title: "Email", info: "mathiarasan.2102@gmail.com", link: "mailto:mathiarasan.2102@gmail.com" },
                                     { icon: Phone, title: "Phone", info: "+91 7558105547", link: "tel:+917558105547" },
-                                    { icon: MapPin, title: "Location", info: "Trichy, Tamil Nadu", link: null }
+                                    { icon: MapPin, title: "Location", info: "Chennai, Tamil Nadu", link: null }
                                 ].map((contact, index) => (
                                     <div key={index} className="flex items-start gap-6 group">
                                         <div className="w-12 h-12 border border-brand-dark-border bg-brand-dark flex items-center justify-center group-hover:border-brand-accent group-hover:text-brand-accent transition-colors duration-500 rounded-full">
