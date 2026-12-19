@@ -1,22 +1,17 @@
 import { ExternalLink, Github, Play, X } from 'lucide-react';
-import { useState, useRef } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import weatherAppImg from '../assets/prjImg/weatherApp.png'
 import taskManagerImg from '../assets/prjImg/taskManager.png'
 import appleCloneImg from '../assets/prjImg/appleClone.png'
-import nostraImg from '../assets/prjImg/nostra.png'
-import greendenImg from '../assets/prjImg/greenden.png'
-import udemyCloneImg from '../assets/prjImg/udemyClone.png'
 import quickChatImg from '../assets/prjImg/quickChat.png'
 import netflixLoginImg from '../assets/prjImg/netflixLogin.png'
-import formValidationImg from '../assets/prjImg/formValidation.png'
 import novamart from '../assets/prjImg/novamart.png'
 import lumoraImg from '../assets/prjImg/lumora.png'
 import luxeEstateImg from '../assets/prjImg/luxeEstate.png'
 import resuforgeImg from '../assets/prjImg/resuForge.png'
 
 export default function Projects() {
-    const [showAll, setShowAll] = useState(false);
     const [activeVideo, setActiveVideo] = useState(null);
 
     const featuredProjects = [
