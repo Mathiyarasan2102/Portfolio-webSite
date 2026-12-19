@@ -73,8 +73,8 @@ export default function Header() {
                     <motion.a
                         initial={{ opacity: 0, x: 20 }}
                         animate={{ opacity: 1, x: 0 }}
-                        href="/Mathiyarasan_P_Full_Stack_Developer.pdf"
-                        download="Mathiyarasan_P_Full_Stack_Developer.pdf"
+                        href="/Mathiyarasan P MERN STACK DEVELOPER.pdf"
+                        download="Mathiyarasan P MERN STACK DEVELOPER.pdf"
                         className="hidden md:inline-flex luxury-button px-6 py-2.5 text-xxs tracking-super-wide cursor-pointer"
                     >
                         RESUME
@@ -105,8 +105,8 @@ export default function Header() {
                                 </button>
                             ))}
                             <a
-                                href="/Mathiyarasan_P_Full_Stack_Developer.pdf"
-                                download="Mathiyarasan_P_Full_Stack_Developer.pdf"
+                                href="/Mathiyarasan P MERN STACK DEVELOPER.pdf"
+                                download="Mathiyarasan P MERN STACK DEVELOPER.pdf"
                                 className="luxury-button px-6 py-4 mt-6 w-full text-center cursor-pointer text-xs tracking-super-wide"
                             >
                                 DOWNLOAD RESUME
