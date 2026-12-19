@@ -13,12 +13,32 @@ import formValidationImg from '../assets/prjImg/formValidation.png'
 import novamart from '../assets/prjImg/novamart.png'
 import lumoraImg from '../assets/prjImg/lumora.png'
 import luxeEstateImg from '../assets/prjImg/luxeEstate.png'
+import resuforgeImg from '../assets/prjImg/resuForge.png'
 
 export default function Projects() {
     const [showAll, setShowAll] = useState(false);
     const [activeVideo, setActiveVideo] = useState(null);
 
     const featuredProjects = [
+        {
+            id: 6,
+            title: "ResuForge",
+            type: "AI-Powered SaaS Application",
+            description: "ResuForge is an AI-powered ATS resume builder and job application assistant that helps job seekers create professional, ATS-friendly resumes tailored to specific job descriptions. Users can upload existing resumes or provide profile information, analyse job descriptions, identify missing keywords, generate customised resumes, and create professional cold emails and cover letters.",
+            problem: "Job seekers struggle to tailor resumes per job description and pass ATS filters; manual resume customisation is time-consuming and error-prone.",
+            responsibility: "Full Stack Development & AI Integration",
+            techChallenge: "Building an AI provider abstraction layer (OpenRouter + Ollama) and accurate ATS keyword matching without fabricating work experience, education, skills, or achievements.",
+            image: resuforgeImg,
+            metrics: [
+                { label: "AI Providers", value: "OpenRouter + Ollama" },
+                { label: "Auth", value: "JWT" },
+                { label: "Export", value: "PDF" },
+            ],
+            technologies: ["React", "Node.js", "Express", "MongoDB", "Zustand", "Tailwind CSS", "OpenRouter", "Ollama", "JWT"],
+            git: "https://github.com/Mathiyarasan2102/AI-Powered-Job-Application-Assistant",
+            live: "https://ai-powered-job-application-assistan.vercel.app",
+            demo: "https://youtu.be/B7r3lYRDlJI",
+        },
         {
             id: 11,
             isInternship: true,
@@ -169,6 +189,17 @@ export default function Projects() {
                                         {project.description}
                                     </div>
 
+                                    {project.metrics && (
+    <div className="flex flex-wrap gap-4 mt-4 text-xs uppercase tracking-wider text-brand-muted">
+        {project.metrics.map((m, idx) => (
+            <div key={idx} className="flex items-center gap-2">
+                <span className="text-brand-light">{m.label}</span>
+                <span className="ml-2 text-brand-accent font-mono">{m.value}</span>
+            </div>
+        ))}
+    </div>
+)}
+
                                     <div className="space-y-3 font-sans text-xs text-gray-400 mb-6">
                                         <p><span className="text-brand-light uppercase">Role</span> &mdash; {project.responsibility}</p>
                                         <p><span className="text-brand-accent uppercase">Challenge</span> &mdash; {project.techChallenge}</p>
@@ -183,8 +214,12 @@ export default function Projects() {
                                     </div>
 
                                     <div className="flex flex-wrap items-center gap-6 font-sans text-xs tracking-widest uppercase mt-6">
-                                        <a href={project.git} target="_blank" rel="noreferrer" className="flex items-center gap-2 text-gray-300 hover:text-brand-accent transition-colors"><Github size={16} /> Source</a>
-                                        <a href={project.live} target="_blank" rel="noreferrer" className="flex items-center gap-2 text-gray-300 hover:text-brand-accent transition-colors"><ExternalLink size={16} /> Visit</a>
+                                        {project.git && (
+                                            <a href={project.git} target="_blank" rel="noreferrer" className="flex items-center gap-2 text-gray-300 hover:text-brand-accent transition-colors"><Github size={16} /> Source</a>
+                                        )}
+                                        {project.live && (
+                                            <a href={project.live} target="_blank" rel="noreferrer" className="flex items-center gap-2 text-gray-300 hover:text-brand-accent transition-colors"><ExternalLink size={16} /> Visit</a>
+                                        )}
                                         {project.demo && (
                                             <button onClick={() => setActiveVideo(project.demo)} className="flex items-center gap-2 text-brand-accent hover:text-white transition-colors cursor-pointer"><Play size={16} fill="currentColor" /> Demo</button>
                                         )}

@@ -6,11 +6,11 @@ const coreStack = [
     { name: "JavaScript", icon: <SiJavascript size={22} />, level: "Proficient" },
     { name: "React.js", icon: <FaReact size={22} />, level: "Proficient" },
     { name: "Redux", icon: <SiRedux size={22} />, level: "Proficient" },
+    { name: "HTML5/CSS3", icon: <FaHtml5 size={22} />, level: "Proficient" },
+    { name: "Tailwind CSS", icon: <SiTailwindcss size={22} />, level: "Proficient" },
     { name: "Node.js", icon: <FaNodeJs size={22} />, level: "Comfortable" },
     { name: "Express.js", icon: <SiExpress size={22} />, level: "Comfortable" },
     { name: "MongoDB", icon: <SiMongodb size={22} />, level: "Comfortable" },
-    { name: "HTML5/CSS3", icon: <FaHtml5 size={22} />, level: "Proficient" },
-    { name: "Tailwind CSS", icon: <SiTailwindcss size={22} />, level: "Proficient" },
 ];
 
 const backendTools = [
