@@ -1,143 +1,68 @@
-# 🚀 Full Stack MERN Portfolio
+# Portfolio — Mathiyarasan P
 
-A modern, high-performance personal portfolio website built to showcase skills, projects, and professional experience. Designed with a mobile-first approach, this application features a sleek dark-themed UI, smooth animations, and a fully functional contact system using **EmailJS**.
+Personal portfolio site. Built with React 19, Tailwind CSS, Vite, and a Node/Express backend. Shows skills, experience, projects, and a working contact form.
 
----
+## What's on the site
 
-## ✨ Key Features
+**Hero** — "MERN & AI Engineer", status badge (Available for Next Role), social links (GitHub, LinkedIn, WhatsApp, Email).
 
--   **🎨 Modern & Responsive UI:** Built with **React** and **Tailwind CSS** for a pixel-perfect experience across all devices.
--   **⚡ High Performance:** Optimized with **Vite** for lightning-fast load times and hot module replacement.
--   **🛠️ Tech Stack Integration:** Demonstrates real-world Full Stack capabilities using the MERN ecosystem (MongoDB, Express, React, Node.js).
--   **📧 Working Contact Form:** Integrated with **EmailJS** to send real-time emails directly from the frontend interface.
--   **🔔 User Feedback:** Uses **React Hot Toast** for professional, non-intrusive success/error notifications.
--   **💫 Smooth Animations:** Enhanced with subtle CSS animations and hover effects for a premium feel.
--   **📱 Mobile-Optimized:** Custom layouts for mobile to ensure readability and usability (e.g., collapsible project cards).
+**About** — "Architect. Not just a Coder." Photo, availability, location (Chennai, Tamil Nadu), education (B.E. Computer Science), focus (Scalable MERN Architectures), plus download resume button.
 
----
+**Experience** — MERN Stack Developer Intern at Least Action Company Pvt. Ltd. (Remote, Oct 2025 – Jan 2026). Built Lumora CMS and LuxeEstate, JWT auth + RBAC, Cloudinary media delivery, MongoDB schemas.
 
-## 🛠️ Technology Stack
+**Skills** — Core: JavaScript, React, Redux, HTML5/CSS3, Tailwind, Node.js, Express, MongoDB. Infrastructure: REST APIs, JWT Auth, Socket.io, MySQL, Git, Vite. Fundamentals: Python, Java. Education: B.E. CS (2022–2025), Diploma CS (2018–2021).
 
-### **Frontend**
--   **Framework:** [React.js 19](https://react.dev/)
--   **Build Tool:** [Vite](https://vitejs.dev/)
--   **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
--   **Icons:** [Lucide React](https://lucide.dev/)
--   **Notifications:** [React Hot Toast](https://react-hot-toast.com/)
--   **Animations:** Custom CSS Keyframes & Transitions
+**System Thinking** — Engineering philosophy: RESTful Architecture, Zero-Trust Auth, Micro-Service Ready, Optimized Schemas, State Predictability, CI/CD Deployment.
 
-### **Backend**
--   **Runtime:** [Node.js](https://nodejs.org/)
--   **Framework:** [Express.js](https://expressjs.com/)
--   **Utilities:** `cors`, `dotenv`
--   **Email Service:** [EmailJS](https://www.emailjs.com/) (REST API integration)
+**Projects** — Featured: ResuForge (AI resume builder, OpenRouter + Ollama, JWT, PDF export), Lumora Photography CMS, LuxeEstate Real Estate, NovaMart E-commerce, QuickChat Realtime (Socket.io). Archived: ListTask Manager, Weather Dash, Apple Landing Clone, Netflix Auth Flow. Each has live link, source, and demo video.
 
----
+**Contact** — Form backed by `/send-email` (EmailJS via backend), reacts with hot toasts. Contact info: email, phone, Chennai location.
 
-## 📂 Project Structure
+## Tech
 
-```bash
-Portfolio-website/
-├── frontend/             # React Client Application
-│   ├── src/
-│   │   ├── components/   # Reusable UI Components (Hero, Projects, Contact, etc.)
-│   │   ├── App.jsx       # Main Application Layout
-│   │   └── index.css     # Global Styles & Tailwind Directives
-│   ├── .env.example      # Frontend Environment Variables Template
-│   └── package.json      # Frontend Dependencies
-│
-├── backend/              # Node.js Express Server
-│   ├── index.js          # API Routes & Server Entry Point
-│   ├── .env.example      # Backend Environment Variables Template
-│   └── package.json      # Backend Dependencies
-│
-└── README.md             # Project Documentation
-```
+Frontend: React 19, Vite, Tailwind CSS v4, Framer Motion, Lucide React, React Hot Toast, React Icons.
 
----
+Backend: Node.js, Express, nodemailer, EmailJS, dotenv, cors.
 
-## 🚀 Getting Started
-
-Follow these instructions to set up the project locally.
-
-### **Prerequisites**
--   **Node.js** (v18 or higher recommended)
--   **npm** or **yarn**
-
-### **1. Clone the Repository**
+## Run it
 
 ```bash
 git clone https://github.com/Mathiyarasan2102/Portfolio-webSite.git
 cd Portfolio-webSite
 ```
 
-### **2. Frontend Setup**
-
-Navigate to the frontend directory, install dependencies, and start the dev server.
-
+Frontend:
 ```bash
 cd frontend
 npm install
-```
-
-**Configure Environment:**
-Create a `.env` file in the `frontend` folder based on `.env.example`:
-
-```properties
-VITE_API_URL=http://localhost:5000
-```
-
-**Run Frontend:**
-```bash
+cp .env.example .env   # set VITE_API_URL=http://localhost:5000
 npm run dev
 ```
-The app will run at `http://localhost:5173`.
 
-### **3. Backend Setup**
-
-Open a new terminal, navigate to the backend directory, and install dependencies.
-
+Backend:
 ```bash
 cd backend
 npm install
-```
-
-**Configure Environment:**
-Create a `.env` file in the `backend` folder based on `.env.example`. You will need your EmailJS credentials.
-
-```properties
-EMAILJS_SERVICE_ID=your_service_id
-EMAILJS_TEMPLATE_ID=your_template_id
-EMAILJS_PUBLIC_KEY=your_public_key
-EMAILJS_PRIVATE_KEY=your_private_key
-PORT=5000
-```
-
-**Run Backend:**
-```bash
+cp .env.example .env   # set EmailJS keys + PORT=5000
 npm start
 ```
-The server will run at `http://localhost:5000`.
 
----
+Frontend runs on `:5173`, backend on `:5000`.
 
-## 🛡️ Security & Best Practices
+## Endpoints
 
--   **Environment Variables:** Sensitive keys (like EmailJS secrets) are stored in `.env` files and never committed to version control.
--   **Input Handling:** The backend securely proxies requests to EmailJS, preventing exposure of private keys on the client side.
--   **Error Handling:** Robust error handling ensures the user receives clear feedback (via Toasts) without exposing server stack traces.
+- `GET /` — health check
+- `POST /send-email` — contact form (name, email, subject, message)
+- `POST /notify-visit` — visitor alert (called on first load)
 
----
+## Deploy
 
-## 👨‍💻 Author
+Frontend on Vercel, backend on Render. Live: https://portfolio-web-site-seven-alpha.vercel.app
 
-**Mathiyarasan P**
-*   **Role:** Full Stack MERN Developer
-*   **Location:** Trichy, Tamil Nadu
-*   **Portfolio:** [Live Demo](https://portfolio-web-site-seven-alpha.vercel.app)
-*   **LinkedIn:** [linkedin.com/in/mathiyarasan-p](https://www.linkedin.com/in/mathiyarasan-p)
-*   **GitHub:** [github.com/Mathiyarasan2102](https://github.com/Mathiyarasan2102)
+## Author
 
----
+Mathiyarasan P — Full Stack MERN Developer, Chennai, Tamil Nadu.
 
-*Made with ❤️ and code.*
+- LinkedIn: https://linkedin.com/in/mathiyarasan-p
+- GitHub: https://github.com/Mathiyarasan2102
+- Email: mathiarasan.2102@gmail.com
