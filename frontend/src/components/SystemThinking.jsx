@@ -2,9 +2,9 @@ import { motion } from "framer-motion";
 
 export default function SystemThinking() {
     const systems = [
-        { id: "01", title: "REST API Design", desc: "Building clear Express routes with validation and consistent responses." },
-        { id: "02", title: "JWT & RBAC", desc: "Protecting routes with JWT authentication and role-based access control." },
-        { id: "03", title: "Modular Backends", desc: "Organizing Node/Express code into routes, controllers and models." },
+        { id: "01", title: "RESTful Architecture", desc: "Designing stateless, cacheable, and uniform interfaces." },
+        { id: "02", title: "Zero-Trust Auth", desc: "Implementing strict JWT-based authorization boundaries." },
+        { id: "03", title: "Micro-Service Ready", desc: "Building modular backends prepared for horizontal scaling." },
         { id: "04", title: "Optimized Schemas", desc: "Engineering MongoDB schemas for high-speed read/write performance." },
         { id: "05", title: "State Predictability", desc: "Managing complex frontend data flows statefully." },
         { id: "06", title: "CI/CD Deployment", desc: "Automating builds and shipping via Vercel and Render." }
