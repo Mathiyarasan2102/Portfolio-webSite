@@ -38,7 +38,7 @@ export default function Hero() {
             className="flex items-center gap-4 mb-10 pb-4 border-b border-brand-dark-border w-full max-w-sm"
           >
             <span className="w-1.5 h-1.5 bg-brand-accent rounded-full box-glow"></span>
-            <span className="font-sans text-xs tracking-widest text-gray-400 uppercase">Status: Open to Work - Immediate Joiner</span>
+            <span className="font-sans text-xs tracking-widest text-gray-400 uppercase">Status: Available for Next Role</span>
           </motion.div>
 
           <motion.div 
@@ -47,7 +47,7 @@ export default function Hero() {
           >
             <h1 className="display-heading text-[12vw] sm:text-[9vw] md:text-[8vw] lg:text-[7vw] xl:text-[6vw] leading-[0.95] text-brand-light tracking-tight">
               Mathiyarasan P.<br/>
-              <span className="text-brand-muted italic font-light">MERN Stack Developer</span> — React, Node.js & MongoDB.
+              <span className="text-brand-muted italic font-light">MERN & AI Engineer</span> — Scalable Systems & Intelligent Products.
             </h1>
           </motion.div>
 
@@ -57,7 +57,7 @@ export default function Hero() {
           >
             <div className="lg:col-span-6 space-y-6">
                 <p className="text-gray-400 text-lg md:text-xl font-light leading-relaxed max-w-xl">
-                I build full-stack web applications with React, Node.js, Express and MongoDB. During my internship I deployed two production apps with REST APIs, JWT authentication and role-based access. Based in Chennai and available to join immediately.
+                I ship production MERN applications and AI-integrated products — from schema design to animated interfaces. Specialized in <strong className="text-brand-light font-medium">scalable backend architecture</strong> and <strong className="text-brand-light font-medium">crafted frontend experiences</strong> that drive measurable impact.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-6 pt-4">
                   <a href="#projects" className="primary-button px-8 py-4 text-center text-sm tracking-widest w-full sm:w-auto">
