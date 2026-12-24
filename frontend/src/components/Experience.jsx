@@ -10,10 +10,10 @@ const Experience = () => {
             location: "Remote",
             period: "Oct 2025 – Jan 2026",
             logItems: [
-                "Architected and deployed two enterprise-grade platforms (Lumora CMS & LuxeEstate) using the MERN stack, managing the full development lifecycle from database design to frontend execution.",
+                "Built and deployed two full-stack platforms (Lumora CMS & LuxeEstate) using the MERN stack, working across database design, APIs and frontend.",
                 "Engineered premium, cinematic user experiences utilizing React, Tailwind CSS, and Framer Motion, specifically focusing on smooth scroll-driven animations and dynamic state management.",
                 "Implemented secure backend infrastructures with Node.js and Express, enforcing strict JWT authentication and Role-Based Access Control (RBAC) for distinct admin, agent, and client dashboards.",
-                "Designed scalable MongoDB schemas to handle complex relational data, powering high-performance property filtering algorithms and automated real-time booking notifications.",
+                "Designed MongoDB schemas for property listings, bookings and content management with complete CRUD functionality.",
                 "Optimized heavy media delivery workflows by integrating Cloudinary for automated high-resolution image processing, drastically reducing page load times."
             ]
         }
