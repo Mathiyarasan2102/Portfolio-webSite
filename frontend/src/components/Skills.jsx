@@ -1,5 +1,5 @@
-import { FaReact, FaNodeJs, FaHtml5, FaCss3Alt, FaGitAlt, FaGithub, FaServer } from "react-icons/fa";
-import { SiJavascript, SiMongodb, SiExpress, SiTailwindcss, SiSocketdotio, SiJsonwebtokens, SiRedux, SiVite, SiMysql } from "react-icons/si";
+import { FaReact, FaNodeJs, FaHtml5, FaCss3Alt, FaGitAlt, FaGithub, FaJava, FaServer } from "react-icons/fa";
+import { SiJavascript, SiMongodb, SiExpress, SiTailwindcss, SiPython, SiSocketdotio, SiJsonwebtokens, SiRedux, SiVite, SiMysql } from "react-icons/si";
 import { motion } from "framer-motion";
 
 const coreStack = [
@@ -14,7 +14,7 @@ const coreStack = [
 ];
 
 const backendTools = [
-    { name: "REST APIs", icon: <FaServer size={22} />, level: "Backend" },
+    { name: "REST APIs", icon: <FaServer size={22} />, level: "Architecture" },
     { name: "JWT Auth", icon: <SiJsonwebtokens size={22} />, level: "Security" },
     { name: "Socket.io", icon: <SiSocketdotio size={22} />, level: "WebSockets" },
     { name: "MySQL", icon: <SiMysql size={22} />, level: "RDMS" },
@@ -23,6 +23,8 @@ const backendTools = [
 ];
 
 const fundamentals = [
+    { name: "Python", icon: <SiPython size={22} />, level: "Data & DSA" },
+    { name: "Java", icon: <FaJava size={22} />, level: "OOP Principles" },
 ];
 
 const education = [
