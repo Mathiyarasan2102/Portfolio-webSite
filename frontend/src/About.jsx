@@ -6,7 +6,7 @@ export default function About() {
         { label: "Availability", value: "Open for Opportunities" },
         { label: "Location", value: "Chennai, Tamil Nadu" },
         { label: "Education", value: "B.E. Computer Science" },
-        { label: "Focus", value: "MERN Stack Development" },
+        { label: "Focus", value: "Scalable MERN Architectures" },
     ];
 
     return (
@@ -33,7 +33,7 @@ export default function About() {
                                 Introduction
                             </span>
                             <h2 className="display-heading text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.1] mb-12 tracking-tight text-brand-light">
-                                Full Stack<br /> <span className="font-light italic text-gray-500">MERN Stack</span><br /> Developer.
+                                Architect.<br /> <span className="font-light italic text-gray-500">Not just a</span><br /> Coder.
                             </h2>
                             <div className="relative w-full max-w-sm aspect-[4/5] p-2 bg-brand-dark border border-brand-dark-border group overflow-hidden">
                                 <div className="absolute inset-0 bg-transparent group-hover:bg-brand-accent/5 z-10 transition-colors duration-700 pointer-events-none"></div>
@@ -52,7 +52,7 @@ export default function About() {
                             className="space-y-12"
                         >
                             <p className="text-xl md:text-2xl text-gray-400 font-light leading-relaxed">
-                                I am a B.E. Computer Science graduate (2025) and MERN Stack Developer based in Chennai. During my internship at Least Action Company, I built and deployed two full-stack applications, developed 20+ reusable React components, and implemented REST APIs with JWT authentication and role-based access control.
+                                I engineer highly scalable, responsive, and robust web applications. My focus crosses the entire stack—delivering <strong className="text-brand-light font-medium">clean React frontend experiences</strong> and backing them with <strong className="text-brand-light font-medium">secure, optimal Node.js architectures</strong>.
                             </p>
                             
                             <div className="border-t border-brand-dark-border pt-10">
@@ -60,7 +60,7 @@ export default function About() {
                                 <ul className="space-y-6 font-sans text-gray-400 font-light">
                                     <li className="flex items-start gap-6 group">
                                         <span className="text-brand-accent font-mono text-sm mt-0.5 group-hover:text-white transition-colors">01</span>
-                                        <span className="leading-relaxed">Break down real-world requirements into clean, modular features.</span>
+                                        <span className="leading-relaxed">Break down complex real-world logic into scalable, modular features.</span>
                                     </li>
                                     <li className="flex items-start gap-6 group">
                                         <span className="text-brand-accent font-mono text-sm mt-0.5 group-hover:text-white transition-colors">02</span>
