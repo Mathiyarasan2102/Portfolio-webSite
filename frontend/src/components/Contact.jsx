@@ -42,10 +42,10 @@ export default function Contact() {
 
             toast.dismiss(loadingToast);
             if (res.ok && data.success) {
-                toast.success("Payload delivered successfully.");
+                toast.success("Message sent successfully. I will reply soon.");
                 e.target.reset();
             } else {
-                toast.error(data.message || "Failed delivery.");
+                toast.error(data.message || "Message could not be sent. Please email me directly.");
             }
         } catch (err) {
             toast.dismiss(loadingToast);
